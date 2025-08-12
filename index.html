@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jalkaran Singh Trader's</title>
+  <style>
+    body {
+      margin: 0;
+      background: #f9f9f9;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+      min-height: 100vh;
+    }
+    h1 {
+      font-size: 2.8rem;
+      color: #004aad;
+      margin-bottom: 30px;
+      font-weight: 700;
+      text-shadow: 1px 1px 3px rgba(0, 74, 173, 0.3);
+    }
+    #editable-area {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 800px;
+      min-height: 350px;
+      padding: 20px 25px;
+      font-size: 1.1rem;
+      color: #222;
+      outline: none;
+      white-space: pre-wrap;
+      line-height: 1.5;
+      border: 2px solid #ddd;
+      transition: border-color 0.3s ease;
+    }
+    #editable-area:focus {
+      border-color: #004aad;
+      box-shadow: 0 0 8px rgba(0,74,173,0.4);
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Jalkaran Singh Trader's</h1>
+  <div id="editable-area" contenteditable="true" spellcheck="true">
+    Yahan apna content likho...
+  </div>
+</body>
+</html>
